@@ -37,7 +37,7 @@ I am a CS student at FAST NUCES, Pakistan (Class of 2027), based in Lahore, Paki
     <td width="50%"><a href="https://github.com/rayyanshaheer/exam-ocr-pipeline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rayyanshaheer&repo=exam-ocr-pipeline&hide_border=true&theme=github_dark_dimmed" alt="Exam OCR Pipeline repository card" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/rayyanshaheer/flower-classifier-pytorch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rayyanshaheer&repo=flower-classifier-pytorch&hide_border=true&theme=github_dark_dimmed" alt="Flower Classifier PyTorch repository card" /></a></td>
+    <td width="50%"><a href="https://github.com/rayyanshaheer/torch-serving-blueprint"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rayyanshaheer&repo=torch-serving-blueprint&hide_border=true&theme=github_dark_dimmed" alt="Torch Serving Blueprint repository card" /></a></td>
     <td width="50%"><a href="https://github.com/rayyanshaheer/stride-fitness-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rayyanshaheer&repo=stride-fitness-api&hide_border=true&theme=github_dark_dimmed" alt="Stride Fitness API repository card" /></a></td>
   </tr>
 </table>
